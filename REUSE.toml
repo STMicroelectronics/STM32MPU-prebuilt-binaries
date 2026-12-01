@@ -1,0 +1,22 @@
+version = 1
+
+# Documentation of this repository
+[[annotations]]
+path = ["README.md", "License.md", "REUSE.toml", "flash_binaries/Version.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "STMicroelectronics"
+SPDX-License-Identifier = "BSD-3-Clause"
+
+# TF-A BL2 images (STM32 header + BL2)
+[[annotations]]
+path = "flash_binaries/tf-a-*.stm32"
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["The TF-A contributors", "STMicroelectronics"]
+SPDX-License-Identifier = "BSD-3-Clause"
+
+# FIP images: OP-TEE (BL32), U-Boot (BL33), TF-A BL31 (STM32MP2) and device trees
+[[annotations]]
+path = "flash_binaries/fip-*-optee-programmer-usb.bin"
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["The TF-A, OP-TEE and U-Boot contributors", "STMicroelectronics"]
+SPDX-License-Identifier = "BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later"
